@@ -2,6 +2,11 @@
 
 ## System Design Cheat Sheet 
 https://gist.github.com/vasanthk/485d1c25737e8e72759f
+https://github.com/donnemartin/system-design-primer#company-engineering-blogs
+
+## Architecting Systems for scale
+https://www.hiredintech.com/system-design/
+https://lethain.com/introduction-to-architecting-systems-for-scale/
 
 ## Links 
 1. https://github.com/kilimchoi/engineering-blogs

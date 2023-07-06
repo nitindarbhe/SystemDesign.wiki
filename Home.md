@@ -1,8 +1,8 @@
 # Welcome to the SystemDesign wiki!
 
 ## System Design Cheat Sheet 
-https://gist.github.com/vasanthk/485d1c25737e8e72759f
-[System Design Primer](https://github.com/donnemartin/system-design-primer#company-engineering-blogs)
+* [System Design Cheat Sheet](https://gist.github.com/vasanthk/485d1c25737e8e72759f )
+* [System Design Primer](https://github.com/donnemartin/system-design-primer#company-engineering-blogs)
 
 ## Architecting Systems for scale
 https://www.hiredintech.com/system-design/

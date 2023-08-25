@@ -6,6 +6,7 @@
 * [System Design Primer](https://github.com/donnemartin/system-design-primer#company-engineering-blogs)
 * [System Design Interview Cheat Sheet](https://systemdesign.one/system-design-interview-cheatsheet/#system-design-template)
 * https://www.hiredintech.com/system-design
+* https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX
 
 ## Architecting Systems for scale
 https://www.hiredintech.com/system-design/
@@ -19,6 +20,7 @@ https://lethain.com/introduction-to-architecting-systems-for-scale/
 2. https://github.com/donnemartin/system-design-primer#company-engineering-blogs
 3. https://github.com/shashank88/system_design
 4. https://github.com/alex-xu-system/bytebytego/blob/main/system_design_links.md
+5. https://github.com/shashank88/system_design
 
 
 ## Interview Preparation

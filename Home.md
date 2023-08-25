@@ -2,6 +2,7 @@
 
 ## System Design Cheat Sheet 
 * [Basic Article for starters](https://aosabook.org/en/v2/distsys.html)
+* [Basic notes] https://github.com/karanpratapsingh/system-design
 * [System Design Cheat Sheet](https://gist.github.com/vasanthk/485d1c25737e8e72759f )
 * [System Design Primer](https://github.com/donnemartin/system-design-primer#company-engineering-blogs)
 * [System Design Interview Cheat Sheet](https://systemdesign.one/system-design-interview-cheatsheet/#system-design-template)

@@ -28,5 +28,8 @@ https://lethain.com/introduction-to-architecting-systems-for-scale/
 ## Interview Preparation
 https://github.com/riti2409/
 
+## Architecture 
+https://github.com/shashank88/system_design#architecture
+
 ## Book Links
 [System Design Interview An Insider’s Guide by Alex Xu](https://github.com/G33kzD3n/Catalogue/blob/master/System%20Design%20Interview%20An%20Insider%E2%80%99s%20Guide%20by%20Alex%20Xu%20(z-lib.org).pdf)

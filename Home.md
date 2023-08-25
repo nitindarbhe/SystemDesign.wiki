@@ -7,6 +7,7 @@
 * [System Design Interview Cheat Sheet](https://systemdesign.one/system-design-interview-cheatsheet/#system-design-template)
 * https://www.hiredintech.com/system-design
 * https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX
+* https://www.interviewbit.com/system-design-interview-questions/
 
 ## Architecting Systems for scale
 https://www.hiredintech.com/system-design/

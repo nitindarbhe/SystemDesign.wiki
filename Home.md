@@ -28,6 +28,9 @@ https://lethain.com/introduction-to-architecting-systems-for-scale/
 ## Interview Preparation
 https://github.com/riti2409/
 
+## Design 
+[Common Design Questions](https://github.com/shashank88/system_design#architecture)
+
 ## Architecture 
 https://github.com/shashank88/system_design#architecture
 

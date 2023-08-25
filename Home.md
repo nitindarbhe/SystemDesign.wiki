@@ -10,6 +10,9 @@
 https://www.hiredintech.com/system-design/
 https://lethain.com/introduction-to-architecting-systems-for-scale/
 
+## React 
+1. https://github.com/riti2409/React_Resources
+
 ## Links 
 1. https://github.com/kilimchoi/engineering-blogs
 2. https://github.com/donnemartin/system-design-primer#company-engineering-blogs
